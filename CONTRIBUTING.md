@@ -75,7 +75,7 @@ Please be respectful to maintainers and disclose AI assistance.
 - Add tests to cover the functionality you are adding or modifying.
 - Add new documentation or update existing content to ensure that the documentation stays consistent with the change you are introducing. See [below](#submitting-pull-requests-for-documentation-changes) for tips on writing documentation.
 - Avoid introducing new dependencies if possible. All dependencies must have an appropriate open source licence (Apache-2.0, BSD, MIT).
-- Make sure your code is `gofmt`ed. Run `make lint` and fix any warnings produced by the linter.
+- Make sure your code is `gofmt`ed. Run `just lint` and fix any warnings produced by the linter.
 
 - Add a changelog entry for your change with the following command:
 
@@ -114,7 +114,7 @@ Developing Cerbos
 
 Cerbos is developed using the [Go programming language](https://golang.org). Check the `go` directive in the `go.mod` file to find out the minimum version of Go required.
 
-[Just](https://just.systems/man/en/chapter_4.html) (a better alternative to `make`) is used as the build scripting system and needs to be installed on the system. Other required build tools are automatically downloaded on demand using the versions defined in `tools/go.mod`.
+[Just](https://just.systems/man/en/packages.html) (a better alternative to `make`) is used as the build scripting system and needs to be installed on the system. Other required build tools are automatically downloaded on demand using the versions defined in `tools/go.mod`.
 
 Run `just` to list all available build targets. Some of the frequently used targets are:
 
